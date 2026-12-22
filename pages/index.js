@@ -64,7 +64,7 @@ export default function Home() {
           <h2 className="sr-only">About</h2>
           <div className={styles.intro_text}>
             <p>
-              Over the past nine years, I&apos;ve built a career in software development focusing on building responsive, user-friendly web interfaces with a keen eye for detail. I have a particular enthusiasm for smooth UX animations and micro-interactions—small touches that make a product feel polished and intuitive.
+              Over the past decade, I&apos;ve built a career in software development focusing on building responsive, user-friendly web interfaces with a keen eye for detail. I have a particular enthusiasm for smooth UX animations and micro-interactions—small touches that make a product feel polished and intuitive.
             </p>
 
             <p>

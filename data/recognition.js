@@ -19,7 +19,8 @@ const RECOGNITIONS = [
   new Recognition({
     id: 'kinetic-auto',
     title: 'Kinetic Auto',
-    url: 'https://graphis.com/entry/2b3d9f88-1607-4f6b-ae7e-974a99716849',
+    // url: 'https://graphis.com/entry/2b3d9f88-1607-4f6b-ae7e-974a99716849',
+    url: 'https://100.typographicarts.org/winners/2023/kinetic',
     projectUrl: 'https://www.kinetic.auto/',
     company: 'One Design Company',
   }),
