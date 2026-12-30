@@ -1,4 +1,4 @@
-import localFont from "@next/font/local";
+import localFont from "next/font/local";
 import { Analytics } from "@vercel/analytics/react";
 import { CurrentSectionProvider } from "context/CurrentSection";
 import { Layout } from "components";
